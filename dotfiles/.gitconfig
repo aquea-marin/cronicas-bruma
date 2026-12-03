@@ -1,0 +1,34 @@
+[user]
+    name = TU_NOMBRE
+    email = tu@email.com
+
+[init]
+    defaultBranch = main
+
+[core]
+    editor = nano
+    pager = less -FRX
+
+[color]
+    ui = auto
+
+[pull]
+    rebase = false
+
+[fetch]
+    prune = true
+
+[diff]
+    colorMoved = zebra
+
+[alias]
+    st = status -sb
+    co = checkout
+    sw = switch
+    br = branch
+    ci = commit
+    cm = commit -m
+    ca = commit --amend
+    lg = log --oneline --graph --decorate --all -20
+    last = log -1 HEAD --stat
+    unstage = reset HEAD --

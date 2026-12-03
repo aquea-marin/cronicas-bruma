@@ -1,0 +1,55 @@
+# ~/.config/starship.toml - Prompt productivo y limpio
+# Instalar starship: curl -sS https://starship.rs/install.sh | sh
+# Activar en bash: eval "$(starship init bash)" (ya incluido en .bash_aliases de este repo)
+
+add_newline = true
+command_timeout = 1000
+
+format = """$username$hostname$directory$git_branch$git_status$python$nodejs$rust$cmd_duration
+$character"""
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+style = "bold cyan"
+
+[git_branch]
+symbol = " "
+style = "bold purple"
+
+[git_status]
+style = "bold yellow"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕"
+modified = "!${count}"
+staged = "+${count}"
+untracked = "?${count}"
+
+[cmd_duration]
+min_time = 2000
+format = " took [$duration](bold yellow)"
+
+[python]
+symbol = " "
+format = 'via [${symbol}${version}( \($virtualenv\))]($style) '
+
+[nodejs]
+symbol = " "
+format = 'via [$symbol($version )]($style)'
+
+[rust]
+symbol = " "
+format = 'via [$symbol($version )]($style)'
+
+[username]
+show_always = false
+style_user = "bold green"
+
+[hostname]
+ssh_only = true
+style = "bold dimmed green"

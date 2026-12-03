@@ -1,0 +1,4 @@
+# Dependencias opcionales
+# Linux/macOS: curses viene con Python normalmente.
+# Windows: descomenta la siguiente línea o usa install.bat
+windows-curses>=2.3.3; platform_system=="Windows"

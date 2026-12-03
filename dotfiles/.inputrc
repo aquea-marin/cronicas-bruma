@@ -1,0 +1,22 @@
+# ~/.inputrc - Mejoras de productividad para readline/bash
+
+# Completar ignorando mayúsculas/minúsculas
+set completion-ignore-case On
+# Tratar - y _ igual en completado
+set completion-map-case On
+# Mostrar todas las opciones con un solo Tab si hay ambigüedad
+set show-all-if-ambiguous On
+set show-all-if-unmodified On
+# Colorear completados por tipo
+set colored-stats On
+set visible-stats On
+# Marcar symlinks
+set mark-symlinked-directories On
+# Completar en medio de palabra
+set skip-completed-text On
+
+# Historial: flechas arriba/abajo buscan por prefijo
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+"\e[C": forward-char
+"\e[D": backward-char

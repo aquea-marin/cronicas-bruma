@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141020"/>
+      <stop offset="100%" stop-color="#2a1f45"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b4a"/>
+      <stop offset="100%" stop-color="#a3122a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect x="10" y="10" width="492" height="492" fill="none" stroke="#c8a05a" stroke-width="4"/>
+  <polygon points="40,380 180,170 260,260 360,120 470,380" fill="#4b3f66" stroke="#7a6a96"/>
+  <polygon points="180,170 220,210 150,210" fill="#e6e6f0"/>
+  <polygon points="360,120 400,170 330,170" fill="#e6e6f0"/>
+  <!-- sword -->
+  <rect x="250" y="145" width="12" height="185" fill="#d8d8e0" rx="2"/>
+  <polygon points="256,120 270,150 242,150" fill="#f0f0f5"/>
+  <rect x="220" y="320" width="72" height="14" fill="#b07a3a" rx="3"/>
+  <rect x="248" y="334" width="16" height="42" fill="#7a4e24" rx="3"/>
+  <circle cx="256" cy="380" r="8" fill="#c8a05a"/>
+  <!-- dragon -->
+  <ellipse cx="385" cy="250" rx="48" ry="34" fill="url(#fire)"/>
+  <polygon points="430,245 475,230 458,250 475,270 430,255" fill="url(#fire)"/>
+  <polygon points="355,235 320,190 365,225" fill="#c43a3a"/>
+  <polygon points="395,225 415,185 410,230" fill="#c43a3a"/>
+  <circle cx="405" cy="242" r="4" fill="#ffd46a"/>
+  <path d="M85 400 Q256 360 430 400" fill="none" stroke="#c8a05a" stroke-width="2" opacity="0.6"/>
+  <text x="256" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="44" font-weight="bold" fill="#f0dcb4" text-anchor="middle">CRÓNICAS</text>
+  <text x="256" y="478" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="bold" fill="#d07070" text-anchor="middle">DE BRUMA</text>
+</svg>
